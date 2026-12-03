@@ -1,5 +1,5 @@
 # Smart_Greenhouse
-# 🌱 Smart Greenhouse Using ESP32
+#  Smart Greenhouse Using ESP32
 
 ##  Project Overview
 
@@ -78,7 +78,7 @@ The SSD1306 OLED displays:
 - Light-condition status
 - Current servo angle
 
-## 📡 Serial Data Logging
+##  Serial Data Logging
 
 The ESP32 sends comma-separated sensor readings at 115200 baud.
 
