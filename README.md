@@ -1,13 +1,13 @@
 # Smart_Greenhouse
 # 🌱 Smart Greenhouse Using ESP32
 
-## 📌 Project Overview
+##  Project Overview
 
 The **Smart Greenhouse** is an embedded systems project based on the ESP32 microcontroller. It monitors environmental conditions using sensors and controls a servo motor according to the light intensity detected by an LDR sensor.
 
 The system measures temperature, humidity, and light intensity. Sensor readings are displayed on an OLED screen and transmitted through Serial communication for monitoring and data collection.
 
-## 🎯 Objectives
+##  Objectives
 
 - Monitor temperature and humidity using a DHT11 sensor.
 - Measure light intensity using an LDR analog sensor.
@@ -15,7 +15,7 @@ The system measures temperature, humidity, and light intensity. Sensor readings 
 - Display sensor readings and servo status on an OLED screen.
 - Transmit sensor data to a computer for logging and analysis.
 
-## 🧰 Hardware Components
+##  Hardware Components
 
 | Component | Purpose |
 |---|---|
@@ -27,7 +27,7 @@ The system measures temperature, humidity, and light intensity. Sensor readings 
 | External regulated 5V supply | Servo power |
 | Jumper wires and breadboard | Circuit connections |
 
-## 🔌 Pin Connections
+##  Pin Connections
 
 | Component | Pin | ESP32 Connection |
 |---|---|---|
@@ -46,7 +46,7 @@ The system measures temperature, humidity, and light intensity. Sensor readings 
 
 **Important:** Do not power the servo from the ESP32 3.3V pin. Use a suitable external supply and a common ground.
 
-## ⚙️ System Operation
+##  System Operation
 
 The system reads the LDR sensor every 2 seconds.
 
@@ -68,7 +68,7 @@ The threshold is configurable in `config.h`:
 
 **Note:** The brightness interpretation assumes that the LDR readings increase in darkness. Actual readings depend on the sensor module and its circuit. The current control logic holds the last servo position when the reading falls below the threshold.
 
-## 🖥️ OLED Display
+##  OLED Display
 
 The SSD1306 OLED displays:
 
@@ -97,7 +97,7 @@ Example:
 
 The data can be collected using the Arduino Serial Monitor or a Python/Jupyter Notebook script.
 
-## 🧑‍💻 Software and Libraries
+##  Software and Libraries
 
 - Arduino IDE
 - ESP32 Arduino Core
@@ -109,7 +109,7 @@ The data can be collected using the Arduino Serial Monitor or a Python/Jupyter N
 
 Install the required libraries through **Arduino IDE → Library Manager**.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Smart_Greenhouse/
@@ -127,7 +127,7 @@ Smart_Greenhouse/
 
 The exact structure may vary depending on whether the project is built with Arduino IDE or PlatformIO.
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. Install Arduino IDE and the ESP32 board package.
 2. Install the required libraries.
@@ -138,7 +138,7 @@ The exact structure may vary depending on whether the project is built with Ardu
 7. Open Serial Monitor at **115200 baud**.
 8. Observe the sensor readings and test the LDR threshold.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Add automatic ventilation using a fan.
 - Add irrigation control based on soil moisture.
@@ -146,8 +146,3 @@ The exact structure may vary depending on whether the project is built with Ardu
 - Build a web dashboard for real-time monitoring.
 - Add historical data visualization and alerts.
 
-## 👩‍🔬 Project Status
-
-**Development in progress.**
-
-This project is intended for educational purposes and demonstrates sensor integration, actuator control, embedded C++, and environmental monitoring using ESP32.
